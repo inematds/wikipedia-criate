@@ -41,6 +41,32 @@ Do not create an account, do not publish anything and do not type any password. 
 | [modelos/05-pedido-de-revisao.txt](modelos/05-pedido-de-revisao.txt) (in Portuguese) | Review request for independent editors |
 | [CASO-REAL.md](CASO-REAL.md) (in Portuguese) | The case of Nei Maldaner and SISNEMA (11/25/2026), with links, mistakes, and fixes |
 
+## How much it costs
+
+The guide and the templates are free. You need an AI assistant with internet access, like Claude Code or Codex, and the work uses up your plan's limit. The kit does not use a paid API. Check the assistant's price on its official website.
+
+- **🧠 AI:** It searches for your articles, builds the dossier and the record, writes the texts and helps fill in the site. All of this uses up your plan's limit.
+- **⚙️ Software, no AI:** There is no program to install. Only the text templates and the browser stay on your computer, and they don't use any AI.
+
+## What’s in the kit
+
+This kit helps you put your name or your company on Wikidata and, if there are enough sources, propose a Wikipedia article, with your connection declared and all the files in Portuguese. Here’s what you get:
+
+**The five templates to fill in**
+
+- **[Source dossier (in Portuguese)](modelos/01-dossie-de-fontes.md)**: organizes the articles about you, with the sentence that proves each fact, and sets apart what still has no source.
+- **[Wikidata record](modelos/02-ficha-wikidata.md)**: lists the fields for the person and the company, with the codes the site uses and space for the source link.
+- **[Connection declaration](modelos/03-pagina-de-usuario.txt)**: provides the text for your user page, which states that the subject is you before any other edit.
+- **[Article draft](modelos/04-rascunho-artigo.wiki)**: gives the outline of a biography in a neutral tone, already in Wikipedia format and with room for the citations.
+- **[Review request](modelos/05-pedido-de-revisao.txt)**: provides the message that asks an independent editor to review the draft and shows where to post it.
+
+**What comes with it**
+
+- **[Real case, step by step (in Portuguese)](CASO-REAL.md)**: shows the timeline of an entry created with AI, with the links, the mistakes and the fixes.
+- **[Example drafts](rascunhos/)**: shows two versions of the article from the real case, with the citations filled in, for you to compare with yours.
+- **[Example dossier (in Portuguese)](DOSSIE-HISTORIA-RS.md)**: shows source research already filled in, still with items to check, with excerpts, links and the weight of each finding.
+- **[Lessons learned](LESSONS.md)**: sums up four precautions drawn from practice, about the account name and checking the sources.
+
 ## The process, start to finish
 
 Who does it: 🧠 session with the person · 🤖 AI (Claude Code / Codex) · 👤 the person themself

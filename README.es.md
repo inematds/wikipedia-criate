@@ -41,6 +41,32 @@ No crees cuentas, no publiques nada y no escribas contraseñas. Muéstrame todo 
 | [modelos/05-pedido-de-revisao.txt](modelos/05-pedido-de-revisao.txt) (en portugués) | Solicitud de revisión para editores independientes |
 | [CASO-REAL.md](CASO-REAL.md) (en portugués) | El caso de Nei Maldaner y SISNEMA (25/11/2026), con enlaces, errores y correcciones |
 
+## Cuánto cuesta
+
+La guía y los modelos son gratuitos. Necesitas tener un asistente de IA con acceso a internet, como Claude Code o Codex, y el trabajo gasta el límite de tu plan. El kit no usa API de pago. Consulta el precio del asistente en el sitio oficial.
+
+- **🧠 IA:** Investiga tus notas, arma el dosier y la ficha, escribe los textos y ayuda a llenar el sitio. Todo eso gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** No hay ningún programa que instalar. En la computadora solo quedan los modelos de texto y el navegador, que no gastan IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a llevar tu nombre o tu empresa a Wikidata y, si hay fuentes suficientes, a proponer un artículo en Wikipedia, con el vínculo declarado y todos los archivos en portugués. Para eso, recibes lo siguiente:
+
+**Los cinco modelos para completar**
+
+- **[Dossier de fuentes (en portugués)](modelos/01-dossie-de-fontes.md)**: organiza las notas sobre ti, con la frase que comprueba cada dato, y separa lo que todavía no tiene fuente.
+- **[Ficha de Wikidata](modelos/02-ficha-wikidata.md)**: enumera los campos de la persona y de la empresa, con los códigos que usa el sitio y el espacio para el enlace de la fuente.
+- **[Declaración de vínculo](modelos/03-pagina-de-usuario.txt)**: trae el texto de tu página de usuario, que avisa que el tema eres tú antes de cualquier otra edición.
+- **[Borrador de artículo](modelos/04-rascunho-artigo.wiki)**: da el esqueleto de una biografía en tono neutral, ya en el formato de Wikipedia y con lugar para las citas.
+- **[Solicitud de revisión](modelos/05-pedido-de-revisao.txt)**: trae el mensaje que le pide a un editor independiente que evalúe el borrador e indica dónde publicarlo.
+
+**Qué más incluye**
+
+- **[Caso real paso a paso (en portugués)](CASO-REAL.md)**: muestra la línea de tiempo de un registro hecho con IA, con los enlaces, los errores y las correcciones.
+- **[Borradores de ejemplo](rascunhos/)**: muestra dos versiones del artículo del caso real, con las citas completas, para que las compares con el tuyo.
+- **[Dossier de ejemplo (en portugués)](DOSSIE-HISTORIA-RS.md)**: muestra una investigación de fuentes ya completada, todavía con puntos por verificar, con fragmentos, enlaces y el peso de cada hallazgo.
+- **[Lecciones aprendidas](LESSONS.md)**: resume cuatro cuidados sacados de la práctica, sobre el nombre de la cuenta y la verificación de las fuentes.
+
 ## El proceso, de principio a fin
 
 Quién lo hace: 🧠 sesión con la persona · 🤖 IA (Claude Code / Codex) · 👤 la propia persona

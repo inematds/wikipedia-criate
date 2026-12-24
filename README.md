@@ -41,6 +41,32 @@ Não crie conta, não publique nada e não digite senha. Mostre tudo antes e esp
 | [modelos/05-pedido-de-revisao.txt](modelos/05-pedido-de-revisao.txt) | Pedido de revisão para editores independentes |
 | [CASO-REAL.md](CASO-REAL.md) | O caso do Nei Maldaner e da SISNEMA (25/11/2026), com links, erros e correções |
 
+## Quanto custa
+
+O guia e os modelos são gratuitos. Você precisa ter um assistente de IA com acesso à internet, como o Claude Code ou o Codex, e o trabalho gasta o limite do seu plano. O kit não usa API paga. Confira o preço do assistente no site oficial.
+
+- **🧠 IA:** Pesquisa suas matérias, monta o dossiê e a ficha, escreve os textos e ajuda a preencher o site. Tudo isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Não há programa para instalar. No computador ficam só os modelos de texto e o navegador, que não gastam IA.
+
+## O que vem no kit
+
+Este kit serve para levar seu nome ou sua empresa ao Wikidata e, se houver fontes suficientes, propor um artigo na Wikipédia, com o vínculo declarado e todos os arquivos em português. Para isso, você recebe:
+
+**Os cinco modelos para preencher**
+
+- **[Dossiê de fontes](modelos/01-dossie-de-fontes.md)**: organiza as matérias sobre você, com a frase que comprova cada fato, e separa o que ainda está sem fonte.
+- **[Ficha do Wikidata](modelos/02-ficha-wikidata.md)**: lista os campos da pessoa e da empresa, com os códigos que o site usa e o espaço para o link da fonte.
+- **[Declaração de vínculo](modelos/03-pagina-de-usuario.txt)**: traz o texto da sua página de usuário, que avisa que o assunto é você antes de qualquer outra edição.
+- **[Rascunho de artigo](modelos/04-rascunho-artigo.wiki)**: dá o esqueleto de uma biografia em tom neutro, já no formato da Wikipédia e com lugar para as citações.
+- **[Pedido de revisão](modelos/05-pedido-de-revisao.txt)**: traz a mensagem que pede a um editor independente para avaliar o rascunho e indica onde postar.
+
+**O que vem junto**
+
+- **[Caso real passo a passo](CASO-REAL.md)**: mostra a linha do tempo de um cadastro feito com IA, com os links, os erros e as correções.
+- **[Rascunhos de exemplo](rascunhos/)**: mostra duas versões do artigo do caso real, com as citações preenchidas, para você comparar com o seu.
+- **[Dossiê de exemplo](DOSSIE-HISTORIA-RS.md)**: mostra uma pesquisa de fontes já preenchida, ainda com itens a conferir, com trechos, links e o peso de cada achado.
+- **[Lições aprendidas](LESSONS.md)**: resume quatro cuidados tirados da prática, sobre o nome da conta e a conferência das fontes.
+
 ## O processo, do início ao fim
 
 Quem faz: 🧠 sessão com a pessoa · 🤖 IA (Claude Code / Codex) · 👤 a própria pessoa

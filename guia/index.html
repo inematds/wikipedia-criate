@@ -108,7 +108,7 @@
   figure.wide img{width:100%;display:block}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -153,7 +153,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em uma frase</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Este é um guia, com modelos prontos, para colocar você ou a sua empresa no <b>Wikidata</b> (a base de dados aberta da Wikipédia, que buscadores e IAs leem) e, quando houver fontes suficientes, na <b>Wikipédia</b>. Serve para empresário, profissional liberal, criador de conteúdo e quem cuida da imagem de alguém. Ensina o caminho que a própria Wikipédia aceita: juntar matérias publicadas por terceiros, declarar que o assunto é você e pedir que um editor independente revise. Você só precisa das suas matérias antigas e de um assistente de IA, como o Claude Code ou o Codex (programas que pesquisam na internet e escrevem os textos por você), para fazer a parte trabalhosa.</p>
 </div></section>
 
@@ -245,6 +245,55 @@
     <div class="card nao"><h3>🚫 Não brigue pelo texto depois</h3><p>Depois de publicado, o artigo não é seu. Peça mudanças na aba "Discussão" do artigo.</p></div>
   </div>
   <div class="card" style="margin-top:16px"><h3>O que este guia não promete</h3><p>Não garante artigo na Wikipédia: quem decide é a comunidade de editores. Garante que você entre pelo caminho certo, com o que tem de melhor, e saiba com franqueza o que ainda falta.</p></div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e os modelos são gratuitos. Você precisa ter um assistente de IA com acesso à internet, como o Claude Code ou o Codex, e o trabalho gasta o limite do seu plano. O kit não usa API paga. Confira o preço do assistente no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Pesquisa suas matérias, monta o dossiê e a ficha, escreve os textos e ajuda a preencher o site. Tudo isso gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Não há programa para instalar. No computador ficam só os modelos de texto e o navegador, que não gastam IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Buscar matérias e montar o dossiê de fontes</td><td data-l="Quem faz">🧠 IA</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Avaliar se dá para o Wikidata e a Wikipédia</td><td data-l="Quem faz">🧠 IA com você</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Montar a ficha do Wikidata com fontes</td><td data-l="Quem faz">🧠 IA</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Criar a conta Wikimedia, com senha e CAPTCHA</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Declarar o seu vínculo na página de usuário</td><td data-l="Quem faz">🧠 IA com você</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Escrever o rascunho neutro do artigo</td><td data-l="Quem faz">🧠 IA</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Pedir a revisão de um editor independente</td><td data-l="Quem faz">🧠 IA com você</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Acompanhar os avisos e a página de discussão</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+</table></div>
+<p class="cu-n">O kit não informa quanto do limite do plano o trabalho consome; pesquisar muitas matérias e deixar a IA clicar no navegador tende a gastar mais.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para levar seu nome ou sua empresa ao Wikidata e, se houver fontes suficientes, propor um artigo na Wikipédia, com o vínculo declarado e todos os arquivos em português. Para isso, você recebe tudo o que está na lista abaixo. O guia é grátis e todos os arquivos do kit estão em português; você precisa de um assistente de IA (assinatura à parte) e de uma conta Wikimedia, que é gratuita.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Os cinco modelos para preencher</h3>
+<ul class="lista sim">
+<li><div><strong>Dossiê de fontes</strong><span>organiza as matérias sobre você, com a frase que comprova cada fato, e separa o que ainda está sem fonte.</span></div></li>
+<li><div><strong>Ficha do Wikidata</strong><span>lista os campos da pessoa e da empresa, com os códigos que o site usa e o espaço para o link da fonte.</span></div></li>
+<li><div><strong>Declaração de vínculo</strong><span>traz o texto da sua página de usuário, que avisa que o assunto é você antes de qualquer outra edição.</span></div></li>
+<li><div><strong>Rascunho de artigo</strong><span>dá o esqueleto de uma biografia em tom neutro, já no formato da Wikipédia e com lugar para as citações.</span></div></li>
+<li><div><strong>Pedido de revisão</strong><span>traz a mensagem que pede a um editor independente para avaliar o rascunho e indica onde postar.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Caso real passo a passo</strong><span>mostra a linha do tempo de um cadastro feito com IA, com os links, os erros e as correções.</span></div></li>
+<li><div><strong>Rascunhos de exemplo</strong><span>mostra duas versões do artigo do caso real, com as citações preenchidas, para você comparar com o seu.</span></div></li>
+<li><div><strong>Dossiê de exemplo</strong><span>mostra uma pesquisa de fontes já preenchida, ainda com itens a conferir, com trechos, links e o peso de cada achado.</span></div></li>
+<li><div><strong>Lições aprendidas</strong><span>resume quatro cuidados tirados da prática, sobre o nome da conta e a conferência das fontes.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">
